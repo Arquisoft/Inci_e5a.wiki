@@ -9,3 +9,4 @@ Mejorada trazabilidad
 
 Eliminado componente que unificaba Loader y Agents
 
+Añadidos autores restantes
