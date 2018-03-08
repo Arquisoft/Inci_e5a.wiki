@@ -1,3 +1,5 @@
+# InciManager
+
 Añadir en Contexto la justificación de decisiones
 
 Añadir a todas las restricciones una justificación y un escenario de calidad (si se puede) y en caso contrario no aplica
