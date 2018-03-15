@@ -20,13 +20,13 @@ Los problemas a resolver de la documentación acerca del InciDashboard es:
 
    Justificar la vista del contexto.
 
-   Mirar justificaciones con atributos de calidad.
+   Mirar justificaciones con atributos de calidad. HECHO
 
    Las vistas deben solucionar claramente los atributos de calidad que se supone que soluciona, explicarlo.
 
    Explicar exactamente que permite cada elemento en el comportamiento de cada uno.
 
-   Añadir los atributos de calidad al final.
+   Añadir los atributos de calidad al final. HECHO
 
    Rehacer las vistas con las interfaces bien definidas.
 
