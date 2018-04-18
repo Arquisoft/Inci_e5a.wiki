@@ -4,6 +4,4 @@ Mejoramos los htmls y le damos más funcionalidad al código, repartimos tareas 
 
 
 
-Fecha: 18/04/2018
-Lugar: EII
-Asistentes: grupo E5A2
+Lugar de la reunión : Sale de estudios EII Tiempo de reunión : 2h y 30h Participantes: Miguel Villademoros Guillermo Díaz Jesús Fernandez Álvaro Camporro
